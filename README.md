@@ -15,9 +15,15 @@ Most of these are small command-line tools with tests in CI and a README you can
 
 **Web and data**
 
-- [web-release-gates](https://github.com/mateopinto56-go/web-release-gates): accessibility, SEO and llms.txt checks on a built static site.
+- [web-release-gates](https://github.com/mateopinto56-go/web-release-gates): an SEO check for one page or a whole site, plus accessibility and llms.txt checks for a site you have already built.
 - [postgres-rls-test-kit](https://github.com/mateopinto56-go/postgres-rls-test-kit): plain SQL tests that show whether row-level security really isolates tenants.
 - [astro-seo-starter](https://github.com/mateopinto56-go/astro-seo-starter): an Astro template with metadata, structured data and a Lighthouse budget.
+
+**Files and repositories**
+
+- [repo-quick-check](https://github.com/mateopinto56-go/repo-quick-check): one line that says whether a GitHub repository is still maintained.
+- [safe-trash](https://github.com/mateopinto56-go/safe-trash): moves files to the trash instead of deleting them, and logs where each one came from.
+- [public-repo-prep](https://github.com/mateopinto56-go/public-repo-prep): looks for secrets and personal data in a private folder, and exports it with a new history.
 
 **Media**
 
